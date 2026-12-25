@@ -411,7 +411,7 @@
     <div class="sec-head">
       <h2>Data Analysis Projects</h2>
     </div>
-    <p class="sec-intro">Independent projects applying SQL, Python, and healthcare domain knowledge to real-world analytical questions in claims data and pharmacovigilance.</p>
+    <p class="sec-intro">Independent projects applying SQL, Python, and healthcare domain knowledge to analytical questions in synthetic claims data and pharmacovigilance.</p>
 
     <!-- Project 1: Medicare Claims -->
     <div class="project">
@@ -426,10 +426,11 @@
         <div class="findings">
           <div class="findings-label">Key Findings</div>
           <ul>
-            <li>Ohio had the highest 30-day readmission rate at 14.1% — 1.6 points above the national mean</li>
+            <li>Ohio had the highest 30-day readmission rate at 14.1% — 1.6 points above the 10-state mean</li>
             <li>Cardiovascular was the highest-cost diagnosis at ~$68K avg billed, with a significant Medicare reimbursement gap</li>
             <li>Specialty hospitals had the highest readmission rate (13.2%); Critical Access the lowest (12.2%)</li>
-            <li>85+ patients showed the highest readmission vulnerability across all age groups</li>
+            <li>No meaningful age pattern: readmission rates ranged only from 12.4% to 12.8% across age groups</li>
+            <li>Data is synthetic: findings demonstrate the method and do not describe real patients, hospitals, or drugs</li>
           </ul>
         </div>
 
@@ -462,10 +463,11 @@
         <div class="findings">
           <div class="findings-label">Key Findings</div>
           <ul>
-            <li>Oncology had the highest serious AE rate at ~51% — significantly above all other drug classes</li>
-            <li>Pneumonitis safety signal detected in oncology drug class (PRR range 1.6–2.9); 3 of 4 oncology drugs exceeded PRR ≥ 2.0 threshold</li>
-            <li>75+ age group showed the highest serious AE vulnerability across both sexes</li>
+            <li>Oncology had the highest serious AE rate at ~51% — well above all other drug classes</li>
+            <li>Simulated pneumonitis signal recovered in 3 of 4 oncology drugs at the PRR ≥ 2.0 threshold (PRR range 1.6–2.9)</li>
+            <li>No consistent age pattern: serious AE rates were highest in the 45–64 group for both sexes (~35%), but differences were small</li>
             <li>Oncology serious AE rates remained consistently elevated across all reporting years (2021–2023)</li>
+            <li>Data is synthetic: findings demonstrate the method and do not describe real patients, hospitals, or drugs</li>
           </ul>
         </div>
 
